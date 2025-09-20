@@ -1,0 +1,9 @@
+Source code in alexandria.lisp is subject to the
+public domain terms described in ALEXANDRIA-LICENSE.txt.
+
+Most of the source code in serapeum.lisp and all of the code in
+serapeum-queue.lisp is Copyright 2014 Paul M. Rodriguez and subject to the
+terms described in SERAPEUM-LICENSE.txt.
+
+Any other code in the ALEXEUM package is subject to the
+public domain terms described in ALEXANDRIA-LICENSE.txt.
